@@ -2,7 +2,7 @@
 .product-section {
   height: auto;
   margin-top: 20px;
-  background-color: white;
+  background-color: var(--color-container);;
 }
 .title {
   display: flex;
@@ -19,7 +19,7 @@
 .input__container {
   display: flex;
   align-items: center;
-  background-color: rgba(226, 226, 226, 0.993);
+  background-color: var(--color-container);;
   border: none;
   border-radius: var(--border-radius-container);
   height: 30px;
@@ -138,7 +138,7 @@
 }
 
 .products__cards:hover .products__img {
-  background-color: white;
+  background-color: var(--color-container);
 }
 
 .products__img {

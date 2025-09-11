@@ -247,6 +247,13 @@ button:hover {
 .created {
   color: #626363;
 }
+
+.trash {
+  position: absolute;
+  right: 15px;
+  cursor: pointer;
+}
+
 /* Стили для статусов */
 
 .Status_a {
@@ -313,4 +320,48 @@ button:hover {
 }
 .table__body:nth-child(7) {
   animation-delay: 0.7s;
+}
+
+/* Анимация удаления */
+.table__body.deleting {
+  animation: slideOut 0.3s ease-out forwards;
+}
+
+@keyframes slideOut {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+    max-height: 100px;
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-100%);
+    max-height: 0;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+/* Улучшенная анимация для кнопки удаления */
+.trash {
+  position: absolute;
+  right: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.trash:hover {
+  transform: scale(1.1);
+  background-color: rgba(255, 0, 0, 0.1);
+  filter: brightness(0.8);
+}
+
+.trash:active {
+  transform: scale(0.95);
 }
